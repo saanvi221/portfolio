@@ -33,7 +33,7 @@ This portfolio was built to showcase my skills, projects, and technical abilitie
 - Add animated timeline
 - Add resume download button
 - Add GitHub integration
-- Deploy on Netlify/Vercel
+- Deploy on Netlify(https://saanvi-portfolio.netlify.app/)
 
 ---
 
@@ -42,5 +42,6 @@ This portfolio was built to showcase my skills, projects, and technical abilitie
 Feel free to star the repository and connect with me on LinkedIn!
 
 ---
+
 
 © 2026 Saanvi Mishra | All Rights Reserved
